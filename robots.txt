@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hanseungwoo555-ops.github.io/career-kit/sitemap.xml
