@@ -63,10 +63,10 @@
   .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
   .wrap-narrow{max-width:820px;margin:0 auto;padding:0 20px}
   header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-  .nav-in{display:flex;align-items:center;justify-content:space-between;height:62px}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;min-height:62px;padding:8px 0;gap:14px}
   .brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--navy);text-decoration:none;font-size:17px}
   .brand .dot{width:12px;height:12px;border-radius:3px;background:var(--gold);display:inline-block}
-  .nav-links{display:none;gap:22px;font-size:14.5px;font-weight:500;color:#39415a}
+  .nav-links{display:none;gap:6px 16px;font-size:13.5px;font-weight:500;color:#39415a;flex-wrap:wrap;justify-content:flex-end;flex:1;min-width:0}
   .nav-links a{text-decoration:none;color:inherit}
   .nav-links a:hover{color:var(--blue)}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:12px;font-weight:700;text-decoration:none;font-size:15.5px;border:0;cursor:pointer;transition:transform .12s ease, box-shadow .12s ease}
@@ -175,6 +175,7 @@
     .article-hero .wrap-narrow{padding-top:58px;padding-bottom:62px}
     .related{gap:14px}
   }
+  @media(max-width:1099px){.nav-links{display:none}}
 </style>
 </head>
 <body>
